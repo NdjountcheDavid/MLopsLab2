@@ -1,4 +1,5 @@
 def add(*args):
+    print("Adding numbers:")
     return sum(args)
 
 def subtract(*args):
